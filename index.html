@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -40,14 +40,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-53d6c8f0b3f9c31b44cb307607e3be2e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-1925e633bbf6412ae531469daffa0755.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -97,12 +98,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
@@ -138,13 +133,17 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-md " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
-          <ul class="navbar-nav navbar-nav-scroll me-auto">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link" href="./about.html"> 
 <span class="menu-text">capecape</span></a>
@@ -156,6 +155,10 @@ window.Quarto = {
   <li class="nav-item">
     <a class="nav-link" href="./talks.html"> 
 <span class="menu-text">capetalks</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://tcapelle.github.io/recipes/"> 
+<span class="menu-text">Recipes</span></a>
   </li>  
   <li class="nav-item compact">
     <a class="nav-link" href="https://github.com/tcapelle"> <i class="bi bi-github" role="img">
@@ -178,7 +181,8 @@ window.Quarto = {
 <span class="menu-text"></span></a>
   </li>  
 </ul>
-          <div class="quarto-navbar-tools">
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
 </div>
             <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
@@ -192,7 +196,7 @@ window.Quarto = {
         
     <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(16)</span></div><div class="category" data-category="QWdlbnRz">Agents <span class="quarto-category-count">(1)</span></div><div class="category" data-category="QXBwbGU=">Apple <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Qmx1ZXNreQ==">Bluesky <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q0ZE">CFD <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y3Y=">cv <span class="quarto-category-count">(3)</span></div><div class="category" data-category="RGlmZnVzaW9u">Diffusion <span class="quarto-category-count">(2)</span></div><div class="category" data-category="ZmFzdGFp">fastai <span class="quarto-category-count">(4)</span></div><div class="category" data-category="R0dNTA==">GGML <span class="quarto-category-count">(1)</span></div><div class="category" data-category="R1BU">GPT <span class="quarto-category-count">(1)</span></div><div class="category" data-category="R1BV">GPU <span class="quarto-category-count">(1)</span></div><div class="category" data-category="R1JQTw==">GRPO <span class="quarto-category-count">(1)</span></div><div class="category" data-category="SEY=">HF <span class="quarto-category-count">(3)</span></div><div class="category" data-category="aHVnZ2luZ2ZhY2U=">huggingface <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bGxhbWEtY3Bw">llama-cpp <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TExNcw==">LLMs <span class="quarto-category-count">(7)</span></div><div class="category" data-category="TVBT">MPS <span class="quarto-category-count">(1)</span></div><div class="category" data-category="T3BlbkFJ">OpenAI <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UGh5c2ljYWwlMjBBSQ==">Physical AI <span class="quarto-category-count">(1)</span></div><div class="category" data-category="cHl0b3JjaA==">pytorch <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UHlUb3JjaA==">PyTorch <span class="quarto-category-count">(6)</span></div><div class="category" data-category="UHl0b3JjaA==">Pytorch <span class="quarto-category-count">(4)</span></div><div class="category" data-category="U0ZU">SFT <span class="quarto-category-count">(3)</span></div><div class="category" data-category="dHJhbnNmb3JtZXJz">transformers <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VHJpdG9u">Triton <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VyUyNkI=">W&amp;B <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content">
+<main class="content column-page-left" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -230,15 +234,15 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="QWdlbnRzJTJDQ0ZEJTJDUGh5c2ljYWwlMjBBSSUyQ1clMjZC" data-listing-date-sort="1784073600000" data-listing-file-modified-sort="1787325745233" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="476">
-<div class="thumbnail"><a href="./posts/senpai-icml/index.html" class="no-external">
+<div class="quarto-post image-right" data-index="0" data-categories="QWdlbnRzJTJDQ0ZEJTJDUGh5c2ljYWwlMjBBSSUyQ1clMjZC" data-listing-date-sort="1784073600000" data-listing-file-modified-sort="1797279967541" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="476">
+<div class="thumbnail"><a href="./posts/senpai-icml/index.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/senpai-icml/architecture.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/senpai-icml/index.html" class="no-external">SENPAI: Self-ExperimentatioN for Physical AI</a>
+<a href="./posts/senpai-icml/index.html" class="no-external-icon">SENPAI: Self-ExperimentatioN for Physical AI</a>
 </h3>
 <div class="listing-categories">
 
@@ -251,12 +255,14 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('VyUyNkI='); return false;">W&amp;B</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/senpai-icml/index.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/senpai-icml/index.html" class="no-external-icon">
 <p>An observability-based research harness where an Advisor agent proposes experiments as GitHub PRs and Student agents run them — presented at ICML 2026’s AI for Science Workshop</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/senpai-icml/index.html" class="no-external">
+<a href="./posts/senpai-icml/index.html" class="no-external-icon">
 <div class="listing-date">
 Jul 15, 2026
 </div>
@@ -267,14 +273,14 @@ Thomas Capelle
 </div>
 </div>
 <div class="quarto-post image-right" data-index="1" data-categories="TExNcyUyQ1RyaXRvbiUyQ0dQVSUyQ0dSUE8=" data-listing-date-sort="1743465600000">
-<div class="thumbnail"><a href="https://wandb.ai/grpo-cuda/axolotl-grpo/reports/Unlocking-GPU-power-Teaching-AI-to-write-Triton-kernels--VmlldzoxMjQ1MzEyOQ" class="no-external">
+<div class="thumbnail"><a href="https://wandb.ai/grpo-cuda/axolotl-grpo/reports/Unlocking-GPU-power-Teaching-AI-to-write-Triton-kernels--VmlldzoxMjQ1MzEyOQ" class="no-external-icon">
 
 <img loading="lazy" src="blog_data/grpo.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://wandb.ai/grpo-cuda/axolotl-grpo/reports/Unlocking-GPU-power-Teaching-AI-to-write-Triton-kernels--VmlldzoxMjQ1MzEyOQ" class="no-external">Unlocking GPU power: Teaching AI to write Triton kernels</a>
+<a href="https://wandb.ai/grpo-cuda/axolotl-grpo/reports/Unlocking-GPU-power-Teaching-AI-to-write-Triton-kernels--VmlldzoxMjQ1MzEyOQ" class="no-external-icon">Unlocking GPU power: Teaching AI to write Triton kernels</a>
 </h3>
 <div class="listing-categories">
 
@@ -287,27 +293,29 @@ Thomas Capelle
 <div class="listing-category" onclick="window.quartoListingCategory('R1JQTw=='); return false;">GRPO</div>
 
 </div>
-<div class="delink listing-description"><a href="https://wandb.ai/grpo-cuda/axolotl-grpo/reports/Unlocking-GPU-power-Teaching-AI-to-write-Triton-kernels--VmlldzoxMjQ1MzEyOQ" class="no-external">
+<div class="listing-description">
+<a href="https://wandb.ai/grpo-cuda/axolotl-grpo/reports/Unlocking-GPU-power-Teaching-AI-to-write-Triton-kernels--VmlldzoxMjQ1MzEyOQ" class="no-external-icon">
 <p>Teaching AI to write Triton kernels.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://wandb.ai/grpo-cuda/axolotl-grpo/reports/Unlocking-GPU-power-Teaching-AI-to-write-Triton-kernels--VmlldzoxMjQ1MzEyOQ" class="no-external">
+<a href="https://wandb.ai/grpo-cuda/axolotl-grpo/reports/Unlocking-GPU-power-Teaching-AI-to-write-Triton-kernels--VmlldzoxMjQ1MzEyOQ" class="no-external-icon">
 <div class="listing-date">
 Apr 1, 2025
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="dHJhbnNmb3JtZXJzJTJDaHVnZ2luZ2ZhY2UlMkNweXRvcmNo" data-listing-date-sort="1739232000000" data-listing-file-modified-sort="1787325745204" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="562">
-<div class="thumbnail"><a href="./posts/2025-02-11-custom-pipeline.html" class="no-external">
+<div class="quarto-post image-right" data-index="2" data-categories="dHJhbnNmb3JtZXJzJTJDaHVnZ2luZ2ZhY2UlMkNweXRvcmNo" data-listing-date-sort="1739232000000" data-listing-file-modified-sort="1797279967512" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="562">
+<div class="thumbnail"><a href="./posts/2025-02-11-custom-pipeline.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/images/mario.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2025-02-11-custom-pipeline.html" class="no-external">Custom Huggingface Pipeline</a>
+<a href="./posts/2025-02-11-custom-pipeline.html" class="no-external-icon">Custom Huggingface Pipeline</a>
 </h3>
 <div class="listing-categories">
 
@@ -318,12 +326,14 @@ Apr 1, 2025
 <div class="listing-category" onclick="window.quartoListingCategory('cHl0b3JjaA=='); return false;">pytorch</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2025-02-11-custom-pipeline.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2025-02-11-custom-pipeline.html" class="no-external-icon">
 <p>How to create a custom pipeline for a model.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2025-02-11-custom-pipeline.html" class="no-external">
+<a href="./posts/2025-02-11-custom-pipeline.html" class="no-external-icon">
 <div class="listing-date">
 Feb 11, 2025
 </div>
@@ -333,15 +343,15 @@ Thomas Capelle
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="3" data-categories="TExNcyUyQ0JsdWVza3k=" data-listing-date-sort="1732924800000" data-listing-file-modified-sort="1787325745204" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="280">
-<div class="thumbnail"><a href="./posts/bluesky_toxicity/flagging_toxic_content.html" class="no-external">
+<div class="quarto-post image-right" data-index="3" data-categories="TExNcyUyQ0JsdWVza3k=" data-listing-date-sort="1732924800000" data-listing-file-modified-sort="1797279967512" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="280">
+<div class="thumbnail"><a href="./posts/bluesky_toxicity/flagging_toxic_content.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/bluesky_toxicity/bslogo.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/bluesky_toxicity/flagging_toxic_content.html" class="no-external">Flagging Toxic Content on Bluesky</a>
+<a href="./posts/bluesky_toxicity/flagging_toxic_content.html" class="no-external-icon">Flagging Toxic Content on Bluesky</a>
 </h3>
 <div class="listing-categories">
 
@@ -350,12 +360,14 @@ Thomas Capelle
 <div class="listing-category" onclick="window.quartoListingCategory('Qmx1ZXNreQ=='); return false;">Bluesky</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/bluesky_toxicity/flagging_toxic_content.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/bluesky_toxicity/flagging_toxic_content.html" class="no-external-icon">
 <p>How to flag toxic content on Bluesky using an LLM toxicity scorer</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/bluesky_toxicity/flagging_toxic_content.html" class="no-external">
+<a href="./posts/bluesky_toxicity/flagging_toxic_content.html" class="no-external-icon">
 <div class="listing-date">
 Nov 30, 2024
 </div>
@@ -366,14 +378,14 @@ Thomas Capelle
 </div>
 </div>
 <div class="quarto-post image-right" data-index="4" data-categories="TExNcyUyQ1B5VG9yY2glMkNIRiUyQ1NGVA==" data-listing-date-sort="1696377600000">
-<div class="thumbnail"><a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-tune-an-LLM-Part-3-The-HuggingFace-Trainer--Vmlldzo1OTEyNjMy" class="no-external">
+<div class="thumbnail"><a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-tune-an-LLM-Part-3-The-HuggingFace-Trainer--Vmlldzo1OTEyNjMy" class="no-external-icon">
 
 <img loading="lazy" src="blog_data/llm3.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-tune-an-LLM-Part-3-The-HuggingFace-Trainer--Vmlldzo1OTEyNjMy" class="no-external">How to Fine-tune an LLM Part 3: The HuggingFace Trainer</a>
+<a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-tune-an-LLM-Part-3-The-HuggingFace-Trainer--Vmlldzo1OTEyNjMy" class="no-external-icon">How to Fine-tune an LLM Part 3: The HuggingFace Trainer</a>
 </h3>
 <div class="listing-categories">
 
@@ -386,12 +398,14 @@ Thomas Capelle
 <div class="listing-category" onclick="window.quartoListingCategory('U0ZU'); return false;">SFT</div>
 
 </div>
-<div class="delink listing-description"><a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-tune-an-LLM-Part-3-The-HuggingFace-Trainer--Vmlldzo1OTEyNjMy" class="no-external">
+<div class="listing-description">
+<a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-tune-an-LLM-Part-3-The-HuggingFace-Trainer--Vmlldzo1OTEyNjMy" class="no-external-icon">
 <p>Exploring how to get the best out of the Hugging Face Trainer and subclasses</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-tune-an-LLM-Part-3-The-HuggingFace-Trainer--Vmlldzo1OTEyNjMy" class="no-external">
+<a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-tune-an-LLM-Part-3-The-HuggingFace-Trainer--Vmlldzo1OTEyNjMy" class="no-external-icon">
 <div class="listing-date">
 Oct 4, 2023
 </div>
@@ -399,14 +413,14 @@ Oct 4, 2023
 </div>
 </div>
 <div class="quarto-post image-right" data-index="5" data-categories="TExNcyUyQ1B5VG9yY2glMkNIRiUyQ1NGVA==" data-listing-date-sort="1695168000000">
-<div class="thumbnail"><a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-Tune-an-LLM-Part-2-Instruction-Tuning-Llama-2--Vmlldzo1NjY0MjE1" class="no-external">
+<div class="thumbnail"><a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-Tune-an-LLM-Part-2-Instruction-Tuning-Llama-2--Vmlldzo1NjY0MjE1" class="no-external-icon">
 
 <img loading="lazy" src="blog_data/llm2.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-Tune-an-LLM-Part-2-Instruction-Tuning-Llama-2--Vmlldzo1NjY0MjE1" class="no-external">How to Fine-Tune an LLM Part 2: Instruction Tuning Llamas</a>
+<a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-Tune-an-LLM-Part-2-Instruction-Tuning-Llama-2--Vmlldzo1NjY0MjE1" class="no-external-icon">How to Fine-Tune an LLM Part 2: Instruction Tuning Llamas</a>
 </h3>
 <div class="listing-categories">
 
@@ -419,12 +433,14 @@ Oct 4, 2023
 <div class="listing-category" onclick="window.quartoListingCategory('U0ZU'); return false;">SFT</div>
 
 </div>
-<div class="delink listing-description"><a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-Tune-an-LLM-Part-2-Instruction-Tuning-Llama-2--Vmlldzo1NjY0MjE1" class="no-external">
+<div class="listing-description">
+<a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-Tune-an-LLM-Part-2-Instruction-Tuning-Llama-2--Vmlldzo1NjY0MjE1" class="no-external-icon">
 <p>Instruction tuning in pure PyTorch</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-Tune-an-LLM-Part-2-Instruction-Tuning-Llama-2--Vmlldzo1NjY0MjE1" class="no-external">
+<a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-Tune-an-LLM-Part-2-Instruction-Tuning-Llama-2--Vmlldzo1NjY0MjE1" class="no-external-icon">
 <div class="listing-date">
 Sep 20, 2023
 </div>
@@ -432,14 +448,14 @@ Sep 20, 2023
 </div>
 </div>
 <div class="quarto-post image-right" data-index="6" data-categories="TExNcyUyQ0dQVCUyQ09wZW5BSQ==" data-listing-date-sort="1689638400000">
-<div class="thumbnail"><a href="https://wandb.ai/capecape/docs_translate/reports/Translating-Weights-Biases-Documentation-with-GPT-4--Vmlldzo0MjQ2MzEw" class="no-external">
+<div class="thumbnail"><a href="https://wandb.ai/capecape/docs_translate/reports/Translating-Weights-Biases-Documentation-with-GPT-4--Vmlldzo0MjQ2MzEw" class="no-external-icon">
 
 <img loading="lazy" src="blog_data/translate.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://wandb.ai/capecape/docs_translate/reports/Translating-Weights-Biases-Documentation-with-GPT-4--Vmlldzo0MjQ2MzEw" class="no-external">Translating Weights &amp; Biases Documentation with GPT-4</a>
+<a href="https://wandb.ai/capecape/docs_translate/reports/Translating-Weights-Biases-Documentation-with-GPT-4--Vmlldzo0MjQ2MzEw" class="no-external-icon">Translating Weights &amp; Biases Documentation with GPT-4</a>
 </h3>
 <div class="listing-categories">
 
@@ -450,12 +466,14 @@ Sep 20, 2023
 <div class="listing-category" onclick="window.quartoListingCategory('T3BlbkFJ'); return false;">OpenAI</div>
 
 </div>
-<div class="delink listing-description"><a href="https://wandb.ai/capecape/docs_translate/reports/Translating-Weights-Biases-Documentation-with-GPT-4--Vmlldzo0MjQ2MzEw" class="no-external">
+<div class="listing-description">
+<a href="https://wandb.ai/capecape/docs_translate/reports/Translating-Weights-Biases-Documentation-with-GPT-4--Vmlldzo0MjQ2MzEw" class="no-external-icon">
 <p>How to use GPT-4 to translate Weights &amp; Biases documentation to Japanese.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://wandb.ai/capecape/docs_translate/reports/Translating-Weights-Biases-Documentation-with-GPT-4--Vmlldzo0MjQ2MzEw" class="no-external">
+<a href="https://wandb.ai/capecape/docs_translate/reports/Translating-Weights-Biases-Documentation-with-GPT-4--Vmlldzo0MjQ2MzEw" class="no-external-icon">
 <div class="listing-date">
 Jul 18, 2023
 </div>
@@ -463,14 +481,14 @@ Jul 18, 2023
 </div>
 </div>
 <div class="quarto-post image-right" data-index="7" data-categories="TExNcyUyQ1B5VG9yY2glMkNIRiUyQ1NGVA==" data-listing-date-sort="1688774400000">
-<div class="thumbnail"><a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-Tune-an-LLM-Part-1-Preparing-a-Dataset-for-Instruction-Tuning--Vmlldzo1NTcxNzE2" class="no-external">
+<div class="thumbnail"><a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-Tune-an-LLM-Part-1-Preparing-a-Dataset-for-Instruction-Tuning--Vmlldzo1NTcxNzE2" class="no-external-icon">
 
 <img loading="lazy" src="blog_data/llm1.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-Tune-an-LLM-Part-1-Preparing-a-Dataset-for-Instruction-Tuning--Vmlldzo1NTcxNzE2" class="no-external">How to Fine-Tune an LLM Part 1: Preparing a Dataset for Instruction Tuning</a>
+<a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-Tune-an-LLM-Part-1-Preparing-a-Dataset-for-Instruction-Tuning--Vmlldzo1NTcxNzE2" class="no-external-icon">How to Fine-Tune an LLM Part 1: Preparing a Dataset for Instruction Tuning</a>
 </h3>
 <div class="listing-categories">
 
@@ -483,12 +501,14 @@ Jul 18, 2023
 <div class="listing-category" onclick="window.quartoListingCategory('U0ZU'); return false;">SFT</div>
 
 </div>
-<div class="delink listing-description"><a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-Tune-an-LLM-Part-1-Preparing-a-Dataset-for-Instruction-Tuning--Vmlldzo1NTcxNzE2" class="no-external">
+<div class="listing-description">
+<a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-Tune-an-LLM-Part-1-Preparing-a-Dataset-for-Instruction-Tuning--Vmlldzo1NTcxNzE2" class="no-external-icon">
 <p>How to prepare a dataset for instruction tuning.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-Tune-an-LLM-Part-1-Preparing-a-Dataset-for-Instruction-Tuning--Vmlldzo1NTcxNzE2" class="no-external">
+<a href="https://wandb.ai/capecape/alpaca_ft/reports/How-to-Fine-Tune-an-LLM-Part-1-Preparing-a-Dataset-for-Instruction-Tuning--Vmlldzo1NTcxNzE2" class="no-external-icon">
 <div class="listing-date">
 Jul 8, 2023
 </div>
@@ -496,14 +516,14 @@ Jul 8, 2023
 </div>
 </div>
 <div class="quarto-post image-right" data-index="8" data-categories="TExNcyUyQ2xsYW1hLWNwcCUyQ0dHTUw=" data-listing-date-sort="1682121600000">
-<div class="thumbnail"><a href="https://wandb.ai/capecape/LLMs/reports/How-to-Run-LLMs-Locally-With-llama-cpp-and-GGML--Vmlldzo0Njg5NzMx" class="no-external">
+<div class="thumbnail"><a href="https://wandb.ai/capecape/LLMs/reports/How-to-Run-LLMs-Locally-With-llama-cpp-and-GGML--Vmlldzo0Njg5NzMx" class="no-external-icon">
 
 <img loading="lazy" src="blog_data/gguf.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://wandb.ai/capecape/LLMs/reports/How-to-Run-LLMs-Locally-With-llama-cpp-and-GGML--Vmlldzo0Njg5NzMx" class="no-external">How to Run LLMs Locally With llama-cpp and GGML</a>
+<a href="https://wandb.ai/capecape/LLMs/reports/How-to-Run-LLMs-Locally-With-llama-cpp-and-GGML--Vmlldzo0Njg5NzMx" class="no-external-icon">How to Run LLMs Locally With llama-cpp and GGML</a>
 </h3>
 <div class="listing-categories">
 
@@ -514,12 +534,14 @@ Jul 8, 2023
 <div class="listing-category" onclick="window.quartoListingCategory('R0dNTA=='); return false;">GGML</div>
 
 </div>
-<div class="delink listing-description"><a href="https://wandb.ai/capecape/LLMs/reports/How-to-Run-LLMs-Locally-With-llama-cpp-and-GGML--Vmlldzo0Njg5NzMx" class="no-external">
+<div class="listing-description">
+<a href="https://wandb.ai/capecape/LLMs/reports/How-to-Run-LLMs-Locally-With-llama-cpp-and-GGML--Vmlldzo0Njg5NzMx" class="no-external-icon">
 <p>GGUF and llama-cpp are a game changer for running LLMs locally.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://wandb.ai/capecape/LLMs/reports/How-to-Run-LLMs-Locally-With-llama-cpp-and-GGML--Vmlldzo0Njg5NzMx" class="no-external">
+<a href="https://wandb.ai/capecape/LLMs/reports/How-to-Run-LLMs-Locally-With-llama-cpp-and-GGML--Vmlldzo0Njg5NzMx" class="no-external-icon">
 <div class="listing-date">
 Apr 22, 2023
 </div>
@@ -527,14 +549,14 @@ Apr 22, 2023
 </div>
 </div>
 <div class="quarto-post image-right" data-index="9" data-categories="RGlmZnVzaW9uJTJDUHlUb3JjaA==" data-listing-date-sort="1677628800000">
-<div class="thumbnail"><a href="https://wandb.ai/capecape/ddpm_clouds/reports/GTC-Diffusion-on-the-Clouds--VmlldzozNzQ1OTkz" class="no-external">
+<div class="thumbnail"><a href="https://wandb.ai/capecape/ddpm_clouds/reports/GTC-Diffusion-on-the-Clouds--VmlldzozNzQ1OTkz" class="no-external-icon">
 
 <img loading="lazy" src="blog_data/diffusion_clouds.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://wandb.ai/capecape/ddpm_clouds/reports/GTC-Diffusion-on-the-Clouds--VmlldzozNzQ1OTkz" class="no-external">Diffusion on the Clouds: Short-term solar energy forecasting with Diffusion Models</a>
+<a href="https://wandb.ai/capecape/ddpm_clouds/reports/GTC-Diffusion-on-the-Clouds--VmlldzozNzQ1OTkz" class="no-external-icon">Diffusion on the Clouds: Short-term solar energy forecasting with Diffusion Models</a>
 </h3>
 <div class="listing-categories">
 
@@ -543,12 +565,14 @@ Apr 22, 2023
 <div class="listing-category" onclick="window.quartoListingCategory('UHlUb3JjaA=='); return false;">PyTorch</div>
 
 </div>
-<div class="delink listing-description"><a href="https://wandb.ai/capecape/ddpm_clouds/reports/GTC-Diffusion-on-the-Clouds--VmlldzozNzQ1OTkz" class="no-external">
+<div class="listing-description">
+<a href="https://wandb.ai/capecape/ddpm_clouds/reports/GTC-Diffusion-on-the-Clouds--VmlldzozNzQ1OTkz" class="no-external-icon">
 <p>Using diffusion models to forecast solar energy production.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://wandb.ai/capecape/ddpm_clouds/reports/GTC-Diffusion-on-the-Clouds--VmlldzozNzQ1OTkz" class="no-external">
+<a href="https://wandb.ai/capecape/ddpm_clouds/reports/GTC-Diffusion-on-the-Clouds--VmlldzozNzQ1OTkz" class="no-external-icon">
 <div class="listing-date">
 Mar 1, 2023
 </div>
@@ -556,14 +580,14 @@ Mar 1, 2023
 </div>
 </div>
 <div class="quarto-post image-right" data-index="10" data-categories="UHlUb3JjaCUyQ0FwcGxlJTJDTVBT" data-listing-date-sort="1677628800000">
-<div class="thumbnail"><a href="https://wandb.ai/capecape/pytorch-M1Pro/reports/Is-the-New-M2Pro-Mac-Mini-a-Deep-Learning-Workstation---VmlldzozNjI3NDE5" class="no-external">
+<div class="thumbnail"><a href="https://wandb.ai/capecape/pytorch-M1Pro/reports/Is-the-New-M2Pro-Mac-Mini-a-Deep-Learning-Workstation---VmlldzozNjI3NDE5" class="no-external-icon">
 
 <img loading="lazy" src="blog_data/macmini.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://wandb.ai/capecape/pytorch-M1Pro/reports/Is-the-New-M2Pro-Mac-Mini-a-Deep-Learning-Workstation---VmlldzozNjI3NDE5" class="no-external">Is the New M2Pro Mac Mini a Deep Learning Workstation?</a>
+<a href="https://wandb.ai/capecape/pytorch-M1Pro/reports/Is-the-New-M2Pro-Mac-Mini-a-Deep-Learning-Workstation---VmlldzozNjI3NDE5" class="no-external-icon">Is the New M2Pro Mac Mini a Deep Learning Workstation?</a>
 </h3>
 <div class="listing-categories">
 
@@ -574,12 +598,14 @@ Mar 1, 2023
 <div class="listing-category" onclick="window.quartoListingCategory('TVBT'); return false;">MPS</div>
 
 </div>
-<div class="delink listing-description"><a href="https://wandb.ai/capecape/pytorch-M1Pro/reports/Is-the-New-M2Pro-Mac-Mini-a-Deep-Learning-Workstation---VmlldzozNjI3NDE5" class="no-external">
+<div class="listing-description">
+<a href="https://wandb.ai/capecape/pytorch-M1Pro/reports/Is-the-New-M2Pro-Mac-Mini-a-Deep-Learning-Workstation---VmlldzozNjI3NDE5" class="no-external-icon">
 <p>Testing the new M2Pro Mac Mini as a deep learning workstation.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://wandb.ai/capecape/pytorch-M1Pro/reports/Is-the-New-M2Pro-Mac-Mini-a-Deep-Learning-Workstation---VmlldzozNjI3NDE5" class="no-external">
+<a href="https://wandb.ai/capecape/pytorch-M1Pro/reports/Is-the-New-M2Pro-Mac-Mini-a-Deep-Learning-Workstation---VmlldzozNjI3NDE5" class="no-external-icon">
 <div class="listing-date">
 Mar 1, 2023
 </div>
@@ -587,12 +613,12 @@ Mar 1, 2023
 </div>
 </div>
 <div class="quarto-post image-right" data-index="11" data-categories="RGlmZnVzaW9uJTJDUHlUb3JjaA==" data-listing-date-sort="1665360000000">
-<div class="thumbnail"><a href="https://wandb.ai/capecape/train_sd/reports/How-To-Train-a-Conditional-Diffusion-Model-From-Scratch--VmlldzoyNzIzNTQ1" class="no-external">
+<div class="thumbnail"><a href="https://wandb.ai/capecape/train_sd/reports/How-To-Train-a-Conditional-Diffusion-Model-From-Scratch--VmlldzoyNzIzNTQ1" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://wandb.ai/capecape/train_sd/reports/How-To-Train-a-Conditional-Diffusion-Model-From-Scratch--VmlldzoyNzIzNTQ1" class="no-external">How To Train a Conditional Diffusion Model From Scratch</a>
+<a href="https://wandb.ai/capecape/train_sd/reports/How-To-Train-a-Conditional-Diffusion-Model-From-Scratch--VmlldzoyNzIzNTQ1" class="no-external-icon">How To Train a Conditional Diffusion Model From Scratch</a>
 </h3>
 <div class="listing-categories">
 
@@ -601,27 +627,29 @@ Mar 1, 2023
 <div class="listing-category" onclick="window.quartoListingCategory('UHlUb3JjaA=='); return false;">PyTorch</div>
 
 </div>
-<div class="delink listing-description"><a href="https://wandb.ai/capecape/train_sd/reports/How-To-Train-a-Conditional-Diffusion-Model-From-Scratch--VmlldzoyNzIzNTQ1" class="no-external">
+<div class="listing-description">
+<a href="https://wandb.ai/capecape/train_sd/reports/How-To-Train-a-Conditional-Diffusion-Model-From-Scratch--VmlldzoyNzIzNTQ1" class="no-external-icon">
 <p>How to train and evaluate a conditional diffusion model in pure PyTorch.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://wandb.ai/capecape/train_sd/reports/How-To-Train-a-Conditional-Diffusion-Model-From-Scratch--VmlldzoyNzIzNTQ1" class="no-external">
+<a href="https://wandb.ai/capecape/train_sd/reports/How-To-Train-a-Conditional-Diffusion-Model-From-Scratch--VmlldzoyNzIzNTQ1" class="no-external-icon">
 <div class="listing-date">
 Oct 10, 2022
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="12" data-categories="UHl0b3JjaCUyQ2Zhc3RhaSUyQ2N2" data-listing-date-sort="1623369600000" data-listing-file-modified-sort="1787325745203" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="657">
-<div class="thumbnail"><a href="./posts/2021-06-11-save_segmentation_masks.html" class="no-external">
+<div class="quarto-post image-right" data-index="12" data-categories="UHl0b3JjaCUyQ2Zhc3RhaSUyQ2N2" data-listing-date-sort="1623369600000" data-listing-file-modified-sort="1797279967512" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="657">
+<div class="thumbnail"><a href="./posts/2021-06-11-save_segmentation_masks.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/images/seg.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2021-06-11-save_segmentation_masks.html" class="no-external">Export Segmentation Masks</a>
+<a href="./posts/2021-06-11-save_segmentation_masks.html" class="no-external-icon">Export Segmentation Masks</a>
 </h3>
 <div class="listing-categories">
 
@@ -632,12 +660,14 @@ Oct 10, 2022
 <div class="listing-category" onclick="window.quartoListingCategory('Y3Y='); return false;">cv</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2021-06-11-save_segmentation_masks.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2021-06-11-save_segmentation_masks.html" class="no-external-icon">
 <p>How to save the outputs of your model to disk</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2021-06-11-save_segmentation_masks.html" class="no-external">
+<a href="./posts/2021-06-11-save_segmentation_masks.html" class="no-external-icon">
 <div class="listing-date">
 Jun 11, 2021
 </div>
@@ -647,15 +677,15 @@ Thomas Capelle
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="13" data-categories="UHl0b3JjaCUyQ2Zhc3RhaSUyQ2N2" data-listing-date-sort="1619827200000" data-listing-file-modified-sort="1787325745203" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="458">
-<div class="thumbnail"><a href="./posts/2021-05-01-moving_mnist.html" class="no-external">
+<div class="quarto-post image-right" data-index="13" data-categories="UHl0b3JjaCUyQ2Zhc3RhaSUyQ2N2" data-listing-date-sort="1619827200000" data-listing-file-modified-sort="1797279967511" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="458">
+<div class="thumbnail"><a href="./posts/2021-05-01-moving_mnist.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/images/moving_mnist.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2021-05-01-moving_mnist.html" class="no-external">Moving MNIST</a>
+<a href="./posts/2021-05-01-moving_mnist.html" class="no-external-icon">Moving MNIST</a>
 </h3>
 <div class="listing-categories">
 
@@ -666,12 +696,14 @@ Thomas Capelle
 <div class="listing-category" onclick="window.quartoListingCategory('Y3Y='); return false;">cv</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2021-05-01-moving_mnist.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2021-05-01-moving_mnist.html" class="no-external-icon">
 <p>How to use fastai to predict the movement of numbers</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2021-05-01-moving_mnist.html" class="no-external">
+<a href="./posts/2021-05-01-moving_mnist.html" class="no-external-icon">
 <div class="listing-date">
 May 1, 2021
 </div>
@@ -681,15 +713,15 @@ Thomas Capelle
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="14" data-categories="UHl0b3JjaCUyQ2Zhc3RhaSUyQ2N2" data-listing-date-sort="1615766400000" data-listing-file-modified-sort="1787325745201" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1970">
-<div class="thumbnail"><a href="./posts/2021-03-15-image_sequences.html" class="no-external">
+<div class="quarto-post image-right" data-index="14" data-categories="UHl0b3JjaCUyQ2Zhc3RhaSUyQ2N2" data-listing-date-sort="1615766400000" data-listing-file-modified-sort="1797279967509" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="10" data-listing-word-count-sort="1970">
+<div class="thumbnail"><a href="./posts/2021-03-15-image_sequences.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/images/timesformer.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2021-03-15-image_sequences.html" class="no-external">Using fastai on sequences of Images</a>
+<a href="./posts/2021-03-15-image_sequences.html" class="no-external-icon">Using fastai on sequences of Images</a>
 </h3>
 <div class="listing-categories">
 
@@ -700,12 +732,14 @@ Thomas Capelle
 <div class="listing-category" onclick="window.quartoListingCategory('Y3Y='); return false;">cv</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2021-03-15-image_sequences.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2021-03-15-image_sequences.html" class="no-external-icon">
 <p>How to use fastai to train an image sequence to image sequence job.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2021-03-15-image_sequences.html" class="no-external">
+<a href="./posts/2021-03-15-image_sequences.html" class="no-external-icon">
 <div class="listing-date">
 Mar 15, 2021
 </div>
@@ -715,15 +749,15 @@ Thomas Capelle
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="15" data-categories="UHl0b3JjaCUyQ2Zhc3RhaQ==" data-listing-date-sort="1614297600000" data-listing-file-modified-sort="1787325745192" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="965">
-<div class="thumbnail"><a href="./posts/2021-02-26-image_resizing.html" class="no-external">
+<div class="quarto-post image-right" data-index="15" data-categories="UHl0b3JjaCUyQ2Zhc3RhaQ==" data-listing-date-sort="1614297600000" data-listing-file-modified-sort="1797279967500" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="965">
+<div class="thumbnail"><a href="./posts/2021-02-26-image_resizing.html" class="no-external-icon">
 
 <img loading="lazy" src="./posts/images/pil2tensor.png" class="thumbnail-image">
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2021-02-26-image_resizing.html" class="no-external">The Devil lives in the details</a>
+<a href="./posts/2021-02-26-image_resizing.html" class="no-external-icon">The Devil lives in the details</a>
 </h3>
 <div class="listing-categories">
 
@@ -732,12 +766,14 @@ Thomas Capelle
 <div class="listing-category" onclick="window.quartoListingCategory('ZmFzdGFp'); return false;">fastai</div>
 
 </div>
-<div class="delink listing-description"><a href="./posts/2021-02-26-image_resizing.html" class="no-external">
+<div class="listing-description">
+<a href="./posts/2021-02-26-image_resizing.html" class="no-external-icon">
 <p>Resizing method matters…</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="./posts/2021-02-26-image_resizing.html" class="no-external">
+<a href="./posts/2021-02-26-image_resizing.html" class="no-external-icon">
 <div class="listing-date">
 Feb 26, 2021
 </div>
@@ -828,7 +864,8 @@ Thomas Capelle
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -837,8 +874,69 @@ Thomas Capelle
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -852,6 +950,7 @@ Thomas Capelle
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1014,44 +1113,54 @@ Thomas Capelle
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1149,6 +1258,9 @@ Thomas Capelle
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 

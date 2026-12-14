@@ -2,46 +2,46 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://tcapelle.github.io/socials.html</loc>
-    <lastmod>2026-08-21T15:22:25.233Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tcapelle.github.io/talks.html</loc>
-    <lastmod>2026-08-21T15:22:25.233Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tcapelle.github.io/posts/2025-02-11-custom-pipeline.html</loc>
-    <lastmod>2026-08-21T15:22:25.204Z</lastmod>
+    <lastmod>2026-12-14T20:26:07.541Z</lastmod>
   </url>
   <url>
     <loc>https://tcapelle.github.io/posts/2021-05-01-moving_mnist.html</loc>
-    <lastmod>2026-08-21T15:22:25.203Z</lastmod>
+    <lastmod>2026-12-14T20:26:07.511Z</lastmod>
   </url>
   <url>
     <loc>https://tcapelle.github.io/posts/2021-06-11-save_segmentation_masks.html</loc>
-    <lastmod>2026-08-21T15:22:25.203Z</lastmod>
+    <lastmod>2026-12-14T20:26:07.512Z</lastmod>
   </url>
   <url>
-    <loc>https://tcapelle.github.io/posts/2021-02-26-image_resizing.html</loc>
-    <lastmod>2026-08-21T15:22:25.192Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tcapelle.github.io/posts/senpai-icml/index.html</loc>
-    <lastmod>2026-08-21T15:22:25.233Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tcapelle.github.io/posts/bluesky_toxicity/flagging_toxic_content.html</loc>
-    <lastmod>2026-08-21T15:22:25.204Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tcapelle.github.io/posts/2021-03-15-image_sequences.html</loc>
-    <lastmod>2026-08-21T15:22:25.201Z</lastmod>
-  </url>
-  <url>
-    <loc>https://tcapelle.github.io/about.html</loc>
-    <lastmod>2026-08-21T15:22:25.145Z</lastmod>
+    <loc>https://tcapelle.github.io/posts/2025-02-11-custom-pipeline.html</loc>
+    <lastmod>2026-12-14T20:26:07.512Z</lastmod>
   </url>
   <url>
     <loc>https://tcapelle.github.io/index.html</loc>
-    <lastmod>2026-08-21T15:22:25.180Z</lastmod>
+    <lastmod>2026-12-14T20:26:07.488Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tcapelle.github.io/about.html</loc>
+    <lastmod>2026-12-14T20:26:07.457Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tcapelle.github.io/talks.html</loc>
+    <lastmod>2026-12-14T20:26:07.541Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tcapelle.github.io/posts/bluesky_toxicity/flagging_toxic_content.html</loc>
+    <lastmod>2026-12-14T20:26:07.512Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tcapelle.github.io/posts/2021-02-26-image_resizing.html</loc>
+    <lastmod>2026-12-14T20:26:07.500Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tcapelle.github.io/posts/2021-03-15-image_sequences.html</loc>
+    <lastmod>2026-12-14T20:26:07.509Z</lastmod>
+  </url>
+  <url>
+    <loc>https://tcapelle.github.io/posts/senpai-icml/index.html</loc>
+    <lastmod>2026-12-14T20:26:07.541Z</lastmod>
   </url>
 </urlset>
