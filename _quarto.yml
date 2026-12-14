@@ -8,11 +8,13 @@ website:
     title: false
     background: dark
     pinned: true
-    collapse: false
+    collapse-below: md
     left:
       - about.qmd
       - index.qmd 
       - talks.qmd
+      - text: Recipes
+        href: https://tcapelle.github.io/recipes/
       - icon: github
         href: https://github.com/tcapelle
       - icon: twitter
